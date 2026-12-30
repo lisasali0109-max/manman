@@ -57,7 +57,7 @@
 ## 示例与本地资产
 
 - 本集示例见仓库 episodes/bowl/package.md《乖乖的碗》。
-- 本地资产在本 skill 的 assets/ 下：scene/ 场景图 16 张（客厅四面墙加补充机位、卧室、厨房、阳台、玄关、卫生间、整屋布局），outfits/ 满满服装 17 套，props/ 道具图 4 张 12 件，voice-*.wav 三角色声音样本，subtitle-reference.jpg 字幕样式参考。角色三视图在 workspace/user/files/1000090521_0_b099.webp。
+- 资产在素材包 assets/ 下：scene/ 场景图 16 张（客厅四面墙加补充机位、卧室、厨房、阳台、玄关、卫生间、整屋布局），outfits/ 满满服装 17 套，props/ 道具图 4 张 12 件，voice-*.wav 三角色声音样本，subtitle-reference.jpg 字幕样式参考。角色三视图在素材包 characters-three-view.jpg。
 - 粉碗是乖乖的、蓝碗是盖子的，全系列不变。
 - 生成工具支持音频参考时传入声音样本，不支持时用角色描述块里的声音描述；当前工具不支持音频参考，交付时提醒用户听声音确认。
 - 定时或事件触发的视频生成需要订阅，当前账号不能用定时任务生成，生成失败只能在聊天里由用户触发重试。
