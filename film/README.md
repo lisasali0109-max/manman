@@ -20,4 +20,4 @@
 4. 一号建议逐条是否成立、是否值得改（此项二号重点）
 
 ## 正本与同步（2026-12-31必须改后）
-剧情以 script.md 为准，视觉锁以 SKILL.md 为准；prompts-all、逐场、characters-scenes、overview、timeline 已重同步。第8场递糖暗光版已补，与 timeline 说法统一。生成画面无字幕，后期字幕（不进生成提示词）。
+剧情以 script.md 为准，视觉锁以 SKILL.md 为准；prompts-all、逐场、characters-scenes、overview、timeline 已重同步。第8场递糖暗光版已补，与 timeline 说法统一。生成画面无字幕，后期字幕（不进生成提示词）。垫图已按P0重做、乖乖锁短毛、风格统一老街（2026-12-31用户定版）。
