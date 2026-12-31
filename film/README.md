@@ -7,9 +7,9 @@
 - `script.md`：第一季完整剧本（最新版）
 - `characters-scenes.md`：人物与场景设定
 - `overview.md`：全剧总说明、结构、生成规则、待补清单
-- `timeline-30s-units.md`：54个30秒单位时间线（时间范围、镜头、剧情、垫图清单、光点状态）
+- `timeline-30s-units.md`：53个单位时间线（约25-34秒/单位，无尾巴，全片约26分半）（时间范围、镜头、剧情、垫图清单、光点状态）
 - `prompts-all.md`：16场提示词全集
-- `prompt-prologue.md`、`prompt-scene-*.md`：逐场提示词
+- `prompt-prologue.md`、`prompt-scene-*.md`：逐场提示词（第1/2场历史版不生产）
 - `review-1-suggestions.md`：一号第一轮全剧检查建议（8处必须补+若干建议）
 - `images.zip`：全部选定垫图（角色定妆、场景主图、序幕及各场首中尾帧，含最新第8场递糖暗光版、第11场半变大倒下；为方便上传已压缩尺寸，内容与原图一致）
 
@@ -18,3 +18,6 @@
 2. 时间线与30秒单位拆分是否合理、时长尾巴
 3. 图片与剧本/提示词是否对得上：角色尺寸、光点大小、服装、站位、道具数量
 4. 一号建议逐条是否成立、是否值得改（此项二号重点）
+
+## 正本与同步（2026-12-31必须改后）
+剧情以 script.md 为准，视觉锁以 SKILL.md 为准；prompts-all、逐场、characters-scenes、overview、timeline 已重同步。第8场递糖暗光版已补，与 timeline 说法统一。生成画面无字幕，后期字幕（不进生成提示词）。
